@@ -8,15 +8,21 @@ finding the pattern matters: defence and cyber security, finance, healthcare.
 
 ## Start here
 
-The installer covers Windows, macOS and Linux. It brings its own dependencies,
-starts the containers and opens Mission Control in your browser when it finishes.
+The installer brings its own dependencies, starts the containers and opens
+Mission Control in your browser when it finishes.
+
+**Linux and macOS**, one command:
 
 ```bash
 curl -sSL https://install.rocketgraph.com/install.sh | sh
 ```
 
+**Windows**, [download and run the installer](https://github.com/Rocketgraphai/rocketgraph-setup/releases/latest/download/RocketgraphSetup.exe).
+macOS also has [a package](https://github.com/Rocketgraphai/rocketgraph-setup/releases/latest/download/Rocketgraph.pkg)
+if you would rather not use the command line.
+
 → **[Rocketgraphai/install](https://github.com/Rocketgraphai/install)** for the
-graphical installers and the full instructions.
+full instructions.
 
 ## What we publish
 
