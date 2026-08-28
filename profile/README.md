@@ -8,7 +8,7 @@ finding the pattern matters: defence and cyber security, finance, healthcare.
 
 Mission Control is how most people drive it: load a graph, write the pattern, get the answer back.
 
-https://github.com/user-attachments/assets/401c021f-95f1-4a84-a12d-62a1bdede395
+https://github.com/user-attachments/assets/a56bcd7c-c01c-4aac-9baf-c884448f459d
 
 ## Start here
 
