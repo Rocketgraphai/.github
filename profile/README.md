@@ -6,6 +6,10 @@
 for datasets large enough that most tools stop being useful. It is used where
 finding the pattern matters: defence and cyber security, finance, healthcare.
 
+Mission Control is how most people drive it: load a graph, write the pattern, get the answer back.
+
+https://github.com/user-attachments/assets/401c021f-95f1-4a84-a12d-62a1bdede395
+
 ## Start here
 
 The installer brings its own dependencies, starts the containers and opens
