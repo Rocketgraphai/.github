@@ -28,7 +28,6 @@ full instructions.
 
 | | |
 | --- | --- |
-| **[install](https://github.com/Rocketgraphai/install)** | Install Rocketgraph on Windows, macOS and Linux |
 | **[rocketgraph](https://github.com/Rocketgraphai/rocketgraph)** | Mission Control, the web application for driving graph workloads |
 | **[pyxgt](https://github.com/Rocketgraphai/pyxgt)** | Getting started with the xGT Python client, and demo notebooks |
 | **[xgt_connector](https://github.com/Rocketgraphai/xgt_connector)** | Move data into xGT from Neo4j, or from anything speaking ODBC |
