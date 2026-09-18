@@ -4,7 +4,7 @@
 
 [Rocketgraph xGT](https://www.rocketgraph.com/) is a property graph engine built
 for datasets large enough that most tools stop being useful. It is used where
-finding the pattern matters: defence and cyber security, finance, healthcare.
+finding the pattern matters: defense and cyber security, finance, healthcare.
 
 Mission Control is how most people drive it: load a graph, write the pattern, get the answer back.
 
